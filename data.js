@@ -1,4 +1,3 @@
-
 const businesses = [
   {
     id: 1,
